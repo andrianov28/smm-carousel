@@ -1,0 +1,7 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#B8492C"/><stop offset="1" stop-color="#F0C3A6"/></linearGradient></defs>
+  <rect width="1080" height="1350" fill="url(#g)"/>
+  <circle cx="540" cy="620" r="290" fill="#FBF7EF" opacity="0.16"/>
+  <text x="540" y="710" text-anchor="middle" font-family="Arial, sans-serif" font-size="220" font-weight="700" fill="#FBF7EF" opacity="0.9">04</text>
+  <text x="540" y="800" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" fill="#FBF7EF" opacity="0.75">замените на картинку</text>
+</svg>
